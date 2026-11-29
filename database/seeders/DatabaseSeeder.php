@@ -249,5 +249,7 @@ Staff: warehouse and delivery records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
